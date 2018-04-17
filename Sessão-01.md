@@ -1,18 +1,23 @@
-### Data: 29/03/2018 às 10h00
+## Data: 29/03/2018 às 10h00
 
 ### Participantes
-Todo o grupo
+
+Todo o grupo estava presente.
 
 ### Pauta da sessão:
+
 1. Definição do líder e do secretário
-2. Definição do pareamento
-3. Definição da estratégia
+2. Definição dos pareamentos
+3. Definição da estratégia inicial 
 
 ### Líder e Secretário
+
 * Líder: Rafael Akiyoshi
 * Secretário: João Pedro
 
-### Pareamento
+## Resultado 
+
+### Pareamentos
 
 Dupla 1:
 * João Pedro
@@ -27,8 +32,9 @@ Dupla 3:
 * Thiago
 
 Dupla 4:
-* Adrienne
+* Adrianne
 * Afonso
 
 ### Estratégia
-Estudar Engenharia de Features para verificar a relevância das features com relação à definição se as partículas são exóticas ou não até a próxima sessão marcada para terça-feira, 3 de abril.
+
+A equipe debateu nessa reunião a respeito da classificação do problema, concluindo que o mesmo se tratava de aprendizado supervisionado, um problema de classificação. A partir de então, decidiu-se que a equipe deve estudar Engenharia de Features para verificar a relevância das features com relação à definição se as partículas são exóticas ou não, obtendo esse conhecimento até a próxima sessão marcada para terça-feira, 3 de abril, a fim de dar início à resolução do problema proposto.
